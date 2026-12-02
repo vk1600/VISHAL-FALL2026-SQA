@@ -44,7 +44,6 @@ jobs:
         run: python fuzz.py --iterations 100 --seed 2026 --output run-evidence/fuzz-results.json --fail-on-failure
 
       - name: Verify forensic instrumentation
-        env:
         run: python forensic_demo.py --output run-evidence/forensics.jsonl --reset
 
       - name: Upload SQA evidence
