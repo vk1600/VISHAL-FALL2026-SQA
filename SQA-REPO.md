@@ -14,6 +14,12 @@ and continuous integration into an existing Python application. The work was
 designed to be deterministic, repeatable in GitHub Actions, and safe for source
 code that processes credentials and Kubernetes manifests.
 
+## Completion status
+
+The public repository includes the ten fuzz targets, ten traced methods, automated
+workflow, and execution evidence. The course spreadsheet and Canvas submission
+are handled separately by the team member.
+
 ## Baseline assessment
 
 The untouched starter was compiled and its four supplied test programs were
@@ -110,9 +116,11 @@ dispatches. The job:
 7. Exercises and verifies all ten forensic integrations.
 8. Uploads reports and logs as the `sqa-evidence` workflow artifact.
 
-The verified local CI-equivalent run completed 30 tests successfully, fuzzed ten
-methods with 1,022 calls and zero failures after remediation, and verified all
-ten forensic integrations.
+[GitHub Actions run 2](https://github.com/vk1600/VISHAL-FALL2026-SQA/actions/runs/46782847749) completed successfully on a hosted Ubuntu runner. All 30 portable tests passed. The fuzzer made 1,022 calls across ten methods with zero exceptions, and the forensic demonstration logged 16 events covering all ten methods. The first workflow run failed validation because of an empty environment mapping. Removing the mapping allowed the job to start.
+
+![Successful GitHub Actions job and completed steps](evidence/actions-execution.png)
+
+The [test log](artifacts/hosted-run-46782847749/test-results.txt), [fuzz results](artifacts/hosted-run-46782847749/fuzz-results.json), and [forensic events](artifacts/hosted-run-46782847749/forensics.jsonl) are copies from that run's uploaded artifact.
 
 ## Evidence
 
