@@ -1,0 +1,3 @@
+Instrumented methods verified: 10
+Forensic events recorded: 16
+Log: artifacts\forensics.jsonl

@@ -1,0 +1,5 @@
+Methods fuzzed: 10
+Total calls: 1022
+Methods with failures: 0
+Unique failures: 0
+Report: artifacts\fuzz-results.json

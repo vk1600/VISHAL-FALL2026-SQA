@@ -1,0 +1,61 @@
+{
+  "generated_at_utc": "2026-11-04T23:30:14.974857+00:00",
+  "methods_tested": 10,
+  "methods_with_failures": 0,
+  "random_iterations_per_method": 100,
+  "results": [
+    {
+      "calls": 103,
+      "method": "parser.checkIfWeirdYAML",
+      "unique_failures": []
+    },
+    {
+      "calls": 103,
+      "method": "parser.checkIfValidHelm",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.isValidUserName",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.isValidPasswordName",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.isValidKey",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.checkIfValidSecret",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.checkIfValidKeyValue",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.scanUserName",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.scanPasswords",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.scanKeys",
+      "unique_failures": []
+    }
+  ],
+  "seed": 2026,
+  "total_calls": 1022,
+  "unique_failures": 0
+}

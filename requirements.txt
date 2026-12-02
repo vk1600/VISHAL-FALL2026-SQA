@@ -1,0 +1,6 @@
+jschema-to-python>=1.2.3,<2
+numpy>=1.24,<3
+pandas>=2.0,<4
+ruamel.yaml>=0.17,<0.20
+sarif-om>=1.0.4,<2
+typer>=0.9,<1

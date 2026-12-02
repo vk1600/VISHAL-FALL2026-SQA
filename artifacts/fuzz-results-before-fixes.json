@@ -1,0 +1,213 @@
+{
+  "generated_at_utc": "2026-11-04T23:26:03.223359+00:00",
+  "methods_tested": 10,
+  "methods_with_failures": 5,
+  "random_iterations_per_method": 100,
+  "results": [
+    {
+      "calls": 103,
+      "method": "parser.checkIfWeirdYAML",
+      "unique_failures": [
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "NoneType",
+              "value": null
+            }
+          ],
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "int",
+              "value": 0
+            }
+          ],
+          "message": "argument of type 'int' is not iterable"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "length": 19,
+              "sha256": "5902bbf0d6a70becb749be11c14d3284e9de58591dbafd40408ba6df8d040de6",
+              "type": "bytes"
+            }
+          ],
+          "message": "a bytes-like object is required, not 'str'"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "message": "argument of type 'bool' is not iterable"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "float",
+              "value": 3.14
+            }
+          ],
+          "message": "argument of type 'float' is not iterable"
+        }
+      ]
+    },
+    {
+      "calls": 103,
+      "method": "parser.checkIfValidHelm",
+      "unique_failures": [
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "NoneType",
+              "value": null
+            }
+          ],
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "int",
+              "value": 0
+            }
+          ],
+          "message": "argument of type 'int' is not iterable"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "length": 9,
+              "sha256": "f72f0384fbc7ee1f186aab98289c553ce1c11042a75d6b056094f61742ad1649",
+              "type": "bytes"
+            }
+          ],
+          "message": "a bytes-like object is required, not 'str'"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "float",
+              "value": 3.14
+            }
+          ],
+          "message": "argument of type 'float' is not iterable"
+        },
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "message": "argument of type 'bool' is not iterable"
+        }
+      ]
+    },
+    {
+      "calls": 102,
+      "method": "scanner.isValidUserName",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.isValidPasswordName",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.isValidKey",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.checkIfValidSecret",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.checkIfValidKeyValue",
+      "unique_failures": []
+    },
+    {
+      "calls": 102,
+      "method": "scanner.scanUserName",
+      "unique_failures": [
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "length": 8,
+              "sha256": "16f78a7d6317f102bbd95fc9a4f3ff2e3249287690b8bdad6b7810f82b34ace3",
+              "type": "str"
+            },
+            {
+              "type": "NoneType",
+              "value": null
+            }
+          ],
+          "message": "'NoneType' object is not iterable"
+        }
+      ]
+    },
+    {
+      "calls": 102,
+      "method": "scanner.scanPasswords",
+      "unique_failures": [
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "length": 8,
+              "sha256": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+              "type": "str"
+            },
+            {
+              "type": "NoneType",
+              "value": null
+            }
+          ],
+          "message": "'NoneType' object is not iterable"
+        }
+      ]
+    },
+    {
+      "calls": 102,
+      "method": "scanner.scanKeys",
+      "unique_failures": [
+        {
+          "exception_type": "TypeError",
+          "input_summary": [
+            {
+              "length": 7,
+              "sha256": "62aee6af5d701b9d8880181a8ae3a99001d00a23d7ccda56879bd0508f506564",
+              "type": "str"
+            },
+            {
+              "type": "NoneType",
+              "value": null
+            }
+          ],
+          "message": "'NoneType' object is not iterable"
+        }
+      ]
+    }
+  ],
+  "seed": 2026,
+  "total_calls": 1022,
+  "unique_failures": 13
+}
